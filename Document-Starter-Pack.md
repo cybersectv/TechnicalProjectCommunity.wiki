@@ -19,10 +19,10 @@ These are needed as a minimum (from personal experience):
 ## Optimising these documents
 1. Project Path Overview
 
-highlight all your 
+highlight all [known] obstacles over the course of your Project. Use the "what if?" section to highlight obstacles and translate the obstacles into consequences.
 1. **High Level Project Plan**
 
-How to optimise: Remember that a plan needs to account 
+How to optimise: Remember that a plan needs to navigate around its obstacles. These should be informed almost entirely by the "what if?" section in the Project Path Overview. 
 1. **Project Progress Report**
 1. **Project Calendar**
 1. **Technical Project Plan**
