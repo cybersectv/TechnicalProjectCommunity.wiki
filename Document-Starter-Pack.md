@@ -15,7 +15,6 @@ These are needed as a minimum (from personal experience). Change the buzzwords t
 1. Build Activities
 1. Testing Approach
 1. Testing Activities
-1. Implementation Approach / Software Deployment Approach
 
 ## Optimising these documents
 * **Project Path Overview**
