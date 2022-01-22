@@ -1,1 +1,1 @@
-Welcome to the TechnicalProjectWiki wiki!
+Welcome to the Technical Project Wiki
