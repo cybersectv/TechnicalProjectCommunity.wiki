@@ -1,5 +1,5 @@
 _this document is in draft_
-# Starter Pack for Technical Projects
+# Approach for Technical Projects
 ## What documents do you need?
 These are needed as a minimum (from personal experience):
 1. Project Path Overview
