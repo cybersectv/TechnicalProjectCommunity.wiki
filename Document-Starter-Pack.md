@@ -2,6 +2,7 @@ _this document is in draft_
 # Starter Pack for Technical Projects
 ## What documents do you need?
 These are needed as a minimum (from personal experience):
+1. Project Path Overview
 1. High Level Project Plan
 1. Project Progress Report
 1. Project Calendar
@@ -67,10 +68,12 @@ Outline the priority tests and think ahead for the Testing Phase. Remember you a
 
 Outline actions for the Testing Phase. Remember you are also testing your decisions and work from Analysis and Design and Build.
 
-*Depending 
+*Depending on how the company submits Project documentation, you can either nest Test Execution Scripts in this document or include them separately
 
 * **Implementation Approach / Software Deployment Approach**
+Describe how you will deliver. This document measures the success of all the above phases and should now link back to the Project path
 
+It should have multiple dates to account for risks pointed out in the Project Path and needs to enable the Project Team to move around known obstacles
 
 
 
