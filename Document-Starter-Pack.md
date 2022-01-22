@@ -20,7 +20,7 @@ These are needed as a minimum (from personal experience):
 ## Optimising these documents
 * **Project Path Overview**
 
-Highlight all [known] obstacles over the course of your Project. Use the "what if?" section to highlight obstacles and translate the obstacles into consequences.
+Highlight all [known] obstacles over the course of your Project. Use the "what if?" section to highlight obstacles and translate the obstacles into clear consequences that you want to avoid
 * **High Level Project Plan**
 
 How to optimise: Remember that a plan needs to navigate around its obstacles. These should be informed almost entirely by the "what if?" section in the Project Path Overview. 
