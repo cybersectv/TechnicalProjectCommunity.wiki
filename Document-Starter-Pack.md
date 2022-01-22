@@ -18,8 +18,10 @@ These are needed as a minimum (from personal experience):
 
 ## Optimising these documents
 1. Project Path Overview
+
 highlight all your 
 1. **High Level Project Plan**
+
 How to optimise: Remember that a plan needs to account 
 1. **Project Progress Report**
 1. **Project Calendar**
