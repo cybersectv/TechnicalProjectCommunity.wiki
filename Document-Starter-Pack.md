@@ -25,47 +25,49 @@ highlight all [known] obstacles over the course of your Project. Use the "what i
 How to optimise: Remember that a plan needs to navigate around its obstacles. These should be informed almost entirely by the "what if?" section in the Project Path Overview. 
 * **Project Progress Report**
 
-
+Updates for your stakeholders, self-explanatory.
 
 * **Project Calendar**
 
-
+This can either be a list of the months and key events, or another type of shared calendar to capture dates and the expected completion date.
 
 * **Technical Project Plan**
 
-
+A technical version for technical stake holders on the Project. This may be the responsibility of the Technical PM on the Project.
 
 *  **Security Approach**
 
-
+Demonstrate that your technical delivery stays within the relevant security boundaries. This will change across different categories of organisation.
 
 * **Implementation Approach**
 
-
+This document is the formal of version of how, what, where, when and why
 
 * **IT Support Document**
 
-
+What do your resources need to know 10 years from now to keep administering, installing, improving and maintaining the health of the delivery?
 
 * **Lessons Learned Report**
 
-
+"Same Mistake" by James Blunt comes to mind. Help to save time on your next Project by avoiding mistakes and identifying process and operational improvements.
 
 * **Analysis and Design Activities**
 
-
+Outline actions for the Analysis and Design Phase
 
 * **Build Activities**
 
-
+Outline actions for the Build Phase, linking back to analysis and design where needed
 
 * **Testing Approach**
 
+Outline the priority tests and think ahead for the Testing Phase. Remember you are also testing your decisions and work from Analysis and Design and Build.
 
+* **Test Plan**
 
-* **Testing Activities**
+Outline actions for the Testing Phase. Remember you are also testing your decisions and work from Analysis and Design and Build.
 
-
+*Depending 
 
 * **Implementation Approach / Software Deployment Approach**
 
