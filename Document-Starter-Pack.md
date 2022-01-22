@@ -1,7 +1,7 @@
 _this document is in draft_
 # Approach for Technical Projects
 ## What documents do you need?
-These are needed as a minimum (from personal experience):
+These are needed as a minimum (from personal experience). Change the buzzwords to suit your corporate terminology:
 1. Project Path Overview
 1. High Level Project Plan
 1. Project Progress Report
