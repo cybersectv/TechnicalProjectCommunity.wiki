@@ -99,12 +99,12 @@ Mitigation tactics
 
 # Project Milestones
 
-## 1. Technical Green Light Reviews
-## 1. Project Security Approach Review
-## 1. Support Green Light Review
-## 1. Lessons Learned Reports
-## 1. Go-Live
-## 1. BAU Transition Green Light
+1. ## Technical Green Light Reviews
+1. ## Project Security Approach Review
+1. ## Support Green Light Review
+1. ## Lessons Learned Reports
+1. ## Go-Live
+1. ## BAU Transition Green Light
 
 
 # Universal Project Risks
